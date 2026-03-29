@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply min-h-screen bg-cream text-stone-800 antialiased;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.8) 0, transparent 34%),
+    radial-gradient(circle at 80% 0, rgba(232, 220, 230, 0.7) 0, transparent 28%),
+    linear-gradient(160deg, #f7f2ea 0%, #f4ece2 100%);
+}
